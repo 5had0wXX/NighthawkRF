@@ -1,0 +1,116 @@
+{
+  "app_name": "NighthawkRF",
+  "config_version": 3,
+  "startup_mode": "airband",
+  "adsb_provider": "auto",
+  "adsb_lol_base_url": "https://api.adsb.lol",
+  "adsb_exchange_base_url": "https://gateway.adsbexchange.com/api/aircraft/v2",
+  "adsb_exchange_api_key": "",
+  "network_adsb_radius_nm": 100,
+  "network_adsb_poll_seconds": 3.0,
+  "network_adsb_timeout_seconds": 10.0,
+  "network_adsb_stale_seconds": 30.0,
+  "adsb_frequency_hz": 1090000000,
+  "tuner_frequency_hz": 1091000000,
+  "sample_rate_hz": 4000000,
+  "baseband_filter_hz": 3500000,
+  "lna_gain_db": 40,
+  "vga_gain_db": 32,
+  "rf_amp": false,
+  "airband_sample_rate_hz": 2000000,
+  "airband_audio_rate_hz": 50000,
+  "airband_tuner_offset_hz": 250000,
+  "airband_baseband_filter_hz": 1750000,
+  "airband_lna_gain_db": 32,
+  "airband_vga_gain_db": 28,
+  "airband_rf_amp": false,
+  "airband_squelch_db": 5.5,
+  "airband_rf_boxcar": 128,
+  "airband_audio_boxcar": 10,
+  "airband_scan_dwell_seconds": 0.9,
+  "airband_scan_hang_seconds": 2.0,
+  "airband_presets": [
+    {
+      "id": "dab-tower-7l-25r-120700000",
+      "name": "DAB Tower 7L/25R",
+      "frequency_hz": 120700000,
+      "frequency_mhz": 120.7,
+      "group": "TOWER"
+    },
+    {
+      "id": "dab-tower-7r-25l-118100000",
+      "name": "DAB Tower 7R/25L",
+      "frequency_hz": 118100000,
+      "frequency_mhz": 118.1,
+      "group": "TOWER"
+    },
+    {
+      "id": "dab-ground-121900000",
+      "name": "DAB Ground",
+      "frequency_hz": 121900000,
+      "frequency_mhz": 121.9,
+      "group": "GROUND"
+    },
+    {
+      "id": "dab-clearance-119300000",
+      "name": "DAB Clearance",
+      "frequency_hz": 119300000,
+      "frequency_mhz": 119.3,
+      "group": "CLEARANCE"
+    },
+    {
+      "id": "dab-atis-132875000",
+      "name": "DAB ATIS",
+      "frequency_hz": 132875000,
+      "frequency_mhz": 132.875,
+      "group": "ATIS"
+    },
+    {
+      "id": "dab-approach-n-low-125800000",
+      "name": "DAB Approach N low",
+      "frequency_hz": 125800000,
+      "frequency_mhz": 125.8,
+      "group": "APPROACH"
+    },
+    {
+      "id": "dab-approach-n-high-118850000",
+      "name": "DAB Approach N high",
+      "frequency_hz": 118850000,
+      "frequency_mhz": 118.85,
+      "group": "APPROACH"
+    },
+    {
+      "id": "dab-approach-s-low-125350000",
+      "name": "DAB Approach S low",
+      "frequency_hz": 125350000,
+      "frequency_mhz": 125.35,
+      "group": "APPROACH"
+    },
+    {
+      "id": "dab-approach-s-high-127075000",
+      "name": "DAB Approach S high",
+      "frequency_hz": 127075000,
+      "frequency_mhz": 127.075,
+      "group": "APPROACH"
+    },
+    {
+      "id": "dab-approach-8-11k-125725000",
+      "name": "DAB Approach 8-11K",
+      "frequency_hz": 125725000,
+      "frequency_mhz": 125.725,
+      "group": "APPROACH"
+    }
+  ],
+  "min_messages": 1,
+  "stale_seconds": 180,
+  "open_browser": true,
+  "http_port": 8090,
+  "no_data_timeout_seconds": 4,
+  "position_pair_max_age_seconds": 10,
+  "receiver_lat": null,
+  "receiver_lon": null,
+  "map_center_lat": 29.2,
+  "map_center_lon": -81.05,
+  "map_zoom": 8,
+  "track_history_points": 32
+}

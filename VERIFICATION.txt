@@ -1,0 +1,24 @@
+NighthawkRF 2.1 verification
+============================
+
+PASS  Python source compilation
+PASS  ADSB.lol point-request construction
+PASS  ADS-B Exchange v2 radius request and local key header
+PASS  Provider record normalization and secret redaction
+PASS  ADS-B CRC vectors
+PASS  Barometric altitude decode
+PASS  Global and local CPR position decode
+PASS  ADS-B velocity/track/vertical-rate decode
+PASS  Synthetic 4 Msps Mode S detector
+PASS  Synthetic AM demodulation and audio frequency
+PASS  AM squelch and monitor bypass
+PASS  Network ADS-B + continuous airband state behavior
+PASS  Saved scan-bank persistence and scanner advance
+PASS  HackRF gain-step normalization
+PASS  Local HTTP dashboard and control API
+PASS  Browser JavaScript syntax and DOM reference validation
+PASS  Demo integration: 5 aircraft + simultaneous 120.700 MHz AM
+
+The physical HackRF/PortaPack, Windows USB driver, antenna, live RF environment,
+and a private ADS-B Exchange account cannot be exercised by the build container.
+Run RUN_SELF_TEST.bat, then START_DEMO.bat, before troubleshooting live use.
